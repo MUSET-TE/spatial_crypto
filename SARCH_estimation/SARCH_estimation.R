@@ -1,5 +1,5 @@
 # ------------------------------------------------------------------------------
-# NARCH_estimation
+# SARCH_estimation
 #
 # Stage 2 of the pipeline: the dynamic network ARCH model, estimated by
 # quasi-maximum likelihood, under each of the three neighbourhood definitions.
@@ -185,7 +185,7 @@ for (i in seq_along(specs)) {
     cat(sprintf("[FILTER FAILED: %s] ", paste(attr(E, "failed"), collapse = ", ")))
   Y <- make_Y(E)
   f <- qml(Y, W)
-  radius <- (f$par[2] + f$par[3]) / (1 - f$par[1])   # see NARCH_diagnostics
+  radius <- (f$par[2] + f$par[3]) / (1 - f$par[1])   # see SARCH_diagnostics
   results[[i]] <- data.frame(
     series = sp$series, order = sprintf("AR(%d)", sp$order[1]), weights = sp$wname,
     rho = f$par[1], gamma = f$par[2], delta = f$par[3], sigma2 = f$par[4],
@@ -247,7 +247,7 @@ write.csv(tab, "estimates.csv", row.names = FALSE)
 # The robustness claim, drawn. Each neighbourhood definition gives a different rho,
 # but every price estimate lies above every volume estimate and the two ranges never
 # meet. That is the reason all six specifications are reported.
-png("NARCH_estimation.png", width = 2400, height = 1100, res = 170)
+png("SARCH_estimation.png", width = 2400, height = 1100, res = 170)
 par(mar = c(5.0, 11.5, 3.2, 2.0))
 
 ord <- c(3, 2, 1, 6, 5, 4)
@@ -278,4 +278,4 @@ text(p_rng[2], 3.28, sprintf("prices: %.3f to %.3f ", p_rng[1], p_rng[2]),
 text(v_rng[2], length(est) + 0.26, sprintf("volumes: %.3f to %.3f ", v_rng[1], v_rng[2]),
      col = "#5A6080", cex = 0.85, font = 2, adj = c(1, 0))
 dev.off()
-cat("\nwrote NARCH_estimation.png, estimates.csv\n")
+cat("\nwrote SARCH_estimation.png, estimates.csv\n")

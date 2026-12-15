@@ -1,5 +1,5 @@
 # ------------------------------------------------------------------------------
-# NARCH_diagnostics
+# SARCH_diagnostics
 #
 # Specification checks and the dynamic stability condition for the two selected
 # network ARCH models.
@@ -230,7 +230,7 @@ cat("  paying off: an eigenvalue condition on a 50 x 50 matrix becomes a scalar 
 # on each day, for both selected models. The flat autocorrelation of the squared
 # residuals is the result to look for. The spike at lag one in the levels is the
 # limitation named above, shown rather than hidden.
-png("NARCH_diagnostics.png", width = 2600, height = 1500, res = 165)
+png("SARCH_diagnostics.png", width = 2600, height = 1500, res = 165)
 par(mfrow = c(2, 4), mar = c(4.0, 4.2, 3.0, 1.0), cex.main = 0.95)
 for (series in names(out)) {
   o  <- out[[series]]
@@ -259,4 +259,4 @@ diag_tab <- data.frame(
   radius_eigen = sapply(out, function(o) o$radius_eigen),
   row.names = NULL)
 write.csv(diag_tab, "diagnostics.csv", row.names = FALSE)
-cat("\nwrote NARCH_diagnostics.png, diagnostics.csv\n")
+cat("\nwrote SARCH_diagnostics.png, diagnostics.csv\n")

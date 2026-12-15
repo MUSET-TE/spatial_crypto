@@ -1,5 +1,5 @@
 # ------------------------------------------------------------------------------
-# NARCH_meanfilter
+# SARCH_meanfilter
 #
 # Stage 1 of the two-stage pipeline: the spatiotemporal ARMA mean filter.
 #
@@ -7,7 +7,7 @@
 # methodological contribution of the paper and it is easy to skip when reading.
 #
 # The neighbourhood matrix W is built from the correlation of returns, in
-# NARCH_weights. Suppose we now fitted a spatial volatility model directly to raw
+# SARCH_weights. Suppose we now fitted a spatial volatility model directly to raw
 # returns. The spatial parameter would pick up the fact that the coins move
 # together, which is precisely what we inserted into W by hand. The estimate would
 # be large and would mean nothing. The argument is circular.
@@ -36,7 +36,7 @@ returns_volumes <- as.matrix(read.csv("returns_volumes.csv", check.names = FALSE
 coins <- colnames(returns_prices)
 cat(sprintf("panel: %d days x %d coins\n", nrow(returns_prices), length(coins)))
 
-# ---- neighbourhood matrices (see NARCH_weights for the full treatment) ---------
+# ---- neighbourhood matrices (see SARCH_weights for the full treatment) ---------
 row_standardise <- function(W) {
   W[!is.finite(W)] <- 0
   diag(W) <- 0
@@ -95,7 +95,7 @@ mean_filter <- function(R, W, order) {
 
 # The selected orders come from a grid over AR 1 to 7 and MA 0 to 4, searched
 # jointly with the three weight matrices and scored by the stage 2 objective
-# subject to the residual diagnostics. See NARCH_estimation for that search.
+# subject to the residual diagnostics. See SARCH_estimation for that search.
 jobs <- list(
   prices  = list(R = returns_prices,  W = W_threshold(returns_prices),  order = c(1, 0, 0)),
   volumes = list(R = returns_volumes, W = W_knn(returns_volumes),       order = c(2, 0, 0))
@@ -140,7 +140,7 @@ E_p <- as.matrix(read.csv("innovations_prices.csv", check.names = FALSE))
 R_p <- returns_prices[(nrow(returns_prices) - nrow(E_p) + 1):nrow(returns_prices), ]
 share_p <- sort(1 - apply(E_p, 2, var) / apply(R_p, 2, var))
 
-png("NARCH_meanfilter.png", width = 2400, height = 1050, res = 170)
+png("SARCH_meanfilter.png", width = 2400, height = 1050, res = 170)
 par(mfrow = c(1, 2), mar = c(6.8, 4.4, 3.0, 1.0), cex.main = 1.0)
 
 bp <- barplot(100 * share_p, col = "#2E7FD4", border = NA, las = 2,
@@ -162,4 +162,4 @@ abline(h = c(-1.96, 1.96) / sqrt(nrow(E_p)), lty = 2, col = "#E8872B")
 abline(h = 0, col = "grey50")
 
 dev.off()
-cat("\nwrote NARCH_meanfilter.png, innovations_prices.csv, innovations_volumes.csv\n")
+cat("\nwrote SARCH_meanfilter.png, innovations_prices.csv, innovations_volumes.csv\n")

@@ -1,5 +1,5 @@
 # ------------------------------------------------------------------------------
-# NARCH_weights
+# SARCH_weights
 #
 # Spatial weight matrices for the cryptocurrency volatility network.
 #
@@ -118,7 +118,7 @@ draw_colour_bar <- function(W) {
     box(col = "grey55")
 }
 
-png("NARCH_weights.png", width = 4900, height = 2450, res = 300)
+png("SARCH_weights.png", width = 4900, height = 2450, res = 300)
 layout(matrix(1:5, 1, 5), widths = c(6, 1.15, 0.5, 6, 1.15))
 par(mar = c(15.2, 15.6, 3.6, 0.4)); draw_panel(W_prices,  "(a) Prices: correlation-thresholded, |r| > 0.15")
 par(mar = c(15.2,  0.4, 3.6, 5.4)); draw_colour_bar(W_prices)
@@ -127,4 +127,4 @@ par(mar = c(15.2, 15.6, 3.6, 0.4)); draw_panel(W_volumes, "(b) Volumes: k-neares
 par(mar = c(15.2,  0.4, 3.6, 7.2)); draw_colour_bar(W_volumes)
 dev.off()
 
-cat("written NARCH_weights.png\n")
+cat("written SARCH_weights.png\n")

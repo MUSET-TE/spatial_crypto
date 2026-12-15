@@ -1,5 +1,5 @@
 # ------------------------------------------------------------------------------
-# NARCH_data
+# SARCH_data
 #
 # Builds the balanced panel behind the network ARCH study of cryptocurrency
 # volatility, and the two descriptive figures that motivate it.
@@ -133,7 +133,7 @@ storage.mode(P10) <- "numeric"
 palette10 <- c("#E4457A", "#2E9E4F", "#2E7FD4", "#E8872B", "#C64BD0",
                "#39B7C4", "#8FA01F", "#1E2761", "#A0522D", "#7A7A7A")
 
-png("NARCH_data.png", width = 2600, height = 1150, res = 170)
+png("SARCH_data.png", width = 2600, height = 1150, res = 170)
 par(mfrow = c(1, 2), mar = c(4.0, 4.4, 2.6, 1.0), cex.main = 1.0)
 
 matplot(dates, P10, type = "l", lty = 1, lwd = 1.3, col = palette10, log = "y",
@@ -150,4 +150,4 @@ axis.Date(1, dates[-1], format = "%Y")
 abline(h = 0, col = "grey60", lwd = 0.8)
 
 dev.off()
-cat("wrote NARCH_data.png, returns_prices.csv, returns_volumes.csv\n")
+cat("wrote SARCH_data.png, returns_prices.csv, returns_volumes.csv\n")

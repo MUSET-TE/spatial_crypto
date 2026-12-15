@@ -1,4 +1,4 @@
-Name of Quantlet: 'NARCH_estimation'
+Name of Quantlet: 'SARCH_estimation'
 
 Published in: 'Spatial Effects and Uncertainty in Cryptocurrencies: the case of Network ARCH Models'
 
@@ -19,7 +19,7 @@ Description: 'Stage 2 of the pipeline: the dynamic network ARCH model estimated 
               that is the evidence that the price versus volume contrast does not depend
               on how the neighbourhood was defined: rho stays in 0.346 to 0.500 for
               prices and in 0.116 to 0.280 for volumes, and the two ranges never meet.
-              A coin left with an all-zero row of W, which happens to dexe under the
+              A coin left with an all-zero row of W, which happens to exactly one coin, DeXe, under the
               threshold rule on volumes, is filtered without the neighbour terms, since
               those drop out of its mean equation by construction.'
 
@@ -29,11 +29,11 @@ Keywords: 'spatial ARCH, quasi-maximum likelihood, Jacobian, log-determinant,
 
 Author: 'Mihai-Adrian Achim, Stefana Belbe, Codruta Mare, Philipp Otto'
 
-See also: 'NARCH_data, NARCH_weights, NARCH_meanfilter, NARCH_diagnostics,
+See also: 'SARCH_data, SARCH_weights, SARCH_meanfilter, SARCH_diagnostics,
            https://github.com/MUSET-TE/spatial_crypto'
 
 Submitted: '11. Nov 2026, Mihai-Adrian Achim'
 
 Datafile: 'returns_prices.csv, returns_volumes.csv'
 
-Output: 'NARCH_estimation.png, estimates.csv'
+Output: 'SARCH_estimation.png, estimates.csv'
