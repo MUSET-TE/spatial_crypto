@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "spatial_crypto: code and data for 'Spatial effects and uncertainty in cryptocurrencies: the case of Network ARCH models'"
+type: software
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/MUSET-TE/spatial_crypto"
+keywords:
+  - volatility networks
+  - cryptocurrency
+  - spatial ARCH
+authors:
+  - family-names: Achim
+    given-names: Mihai-Adrian
+    orcid: "https://orcid.org/0009-0000-2661-2740"
+  - family-names: Belbe
+    given-names: Ștefana
+    orcid: "https://orcid.org/0000-0002-1838-620X"
+  - family-names: Mare
+    given-names: Codruța
+    orcid: "https://orcid.org/0000-0002-4920-7462"
+    affiliation: "Babeș-Bolyai University, Cluj-Napoca, Romania"
+  - family-names: Otto
+    given-names: Philipp
+    orcid: "https://orcid.org/0000-0002-9796-6682"
+preferred-citation:
+  type: article
+  title: "Spatial effects and uncertainty in cryptocurrencies: the case of Network ARCH models"
+  journal: "Finance Research Letters"
+  year: 2026
+  doi: 10.1016/j.frl.2026.110729
+  authors:
+    - family-names: Achim
+      given-names: Mihai-Adrian
+      orcid: "https://orcid.org/0009-0000-2661-2740"
+    - family-names: Belbe
+      given-names: Ștefana
+      orcid: "https://orcid.org/0000-0002-1838-620X"
+    - family-names: Mare
+      given-names: Codruța
+      orcid: "https://orcid.org/0000-0002-4920-7462"
+    - family-names: Otto
+      given-names: Philipp
+      orcid: "https://orcid.org/0000-0002-9796-6682"

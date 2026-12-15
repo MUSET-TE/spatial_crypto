@@ -170,8 +170,10 @@ The published results were produced with:
 
 ## Licence
 
-All code and data in this repository are licensed under the terms described in
-[`LICENSE`](./LICENSE).
+The code and data in this repository are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0): they may be used,
+shared and adapted for non-commercial purposes, provided that appropriate credit is given
+by citing the article below. See [`LICENSE`](./LICENSE).
 
 ## Acknowledgement
 This work was supported by a grant of the Ministry of Research, Innovation and Digitization, CNCS - UEFISCDI, project number PN-IV-P2-2.1-TE-2023-1317, within PNCDI IV. 
@@ -180,7 +182,10 @@ This work also acknowledges the Marie Skłodowska-Curie Actions under the Europe
 
 ## Cite
 
-Use is restricted to academic, non-commercial purposes only. Citation of the following
-article is required:
+Use is restricted to non-commercial purposes. If you use this code or data, please cite:
 
-* Achim, M.-A., Belbe, Ș., Mare, C., Otto, P. (2026). Spatial effects and uncertainty in cryptocurrencies: the case of Network ARCH models. *Finance Research Letters*. https://doi.org/
+* Achim, M.-A., Belbe, Ș., Mare, C., & Otto, P. (2026). Spatial effects and uncertainty in
+  cryptocurrencies: the case of Network ARCH models. *Finance Research Letters*.
+  https://doi.org/10.1016/j.frl.2026.110729
+
+A citation file is provided in [`CITATION.cff`](./CITATION.cff).
