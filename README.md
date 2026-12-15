@@ -188,4 +188,10 @@ Use is restricted to non-commercial purposes. If you use this code or data, plea
   cryptocurrencies: the case of Network ARCH models. *Finance Research Letters*.
   https://doi.org/10.1016/j.frl.2026.110729
 
+and this archive of the code and data:
+
+* Achim, M.-A., Belbe, Ș., Mare, C., & Otto, P. (2026). *spatial_crypto: code and data for
+  "Spatial effects and uncertainty in cryptocurrencies"* [Software]. Zenodo.
+  https://doi.org/10.5281/zenodo.25250012
+
 A citation file is provided in [`CITATION.cff`](./CITATION.cff).

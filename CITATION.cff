@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite the article below."
 title: "spatial_crypto: code and data for 'Spatial effects and uncertainty in cryptocurrencies: the case of Network ARCH models'"
 type: software
+doi: 10.5281/zenodo.25250012
 license: CC-BY-NC-4.0
 repository-code: "https://github.com/MUSET-TE/spatial_crypto"
 keywords:
